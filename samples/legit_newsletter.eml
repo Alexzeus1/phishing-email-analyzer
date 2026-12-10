@@ -1,0 +1,11 @@
+From: IT Service Desk <it@wareville.thm>
+To: sarah@wareville.thm
+Subject: Scheduled maintenance on Saturday
+Authentication-Results: mx.wareville.thm; spf=pass; dkim=pass; dmarc=pass
+
+Hi Sarah,
+The file server will be offline on Saturday from 09:00 to 11:00 for patching.
+Details are on the intranet: https://intranet.wareville.thm/maintenance
+
+Thanks,
+IT Service Desk
